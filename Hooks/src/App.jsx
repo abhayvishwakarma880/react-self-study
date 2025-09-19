@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
-import './App.css'
+// import './App.css'
 import Objectss from './Objectss'
+import ToggleSwitch from './Projects/ToggleSwitch/ToggleSwitch'
 
 function App() {
   // const [number, setNumber] = useState(0)
@@ -22,7 +23,8 @@ function App() {
       <h1>{number}</h1>
       <h1>{count}</h1>
       <button onClick={clickk}>Increase</button> */}
-      <Objectss />
+      {/* <Objectss /> */}
+      <ToggleSwitch />
     </>
   )
 }
